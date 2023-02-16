@@ -3,7 +3,7 @@ Credits go to [TheWorldMachinima](https://github.com/TheWorldMachinima), by the 
 
 To make a custom achievement, you'll need a `.json` and `.lua` file.
 
-This is an example for .json:
+This is an example for `.json`:
 ```json
 {
 	"name": "Road to Ten Million",
@@ -18,7 +18,7 @@ This is an example for .json:
         "song": ""
 }
 ```
-And this is an example for .lua (optional):
+And this is an example for `.lua` (optional):
 ```lua
 function onUpdate(elapsed) 
   if getProperty("songScore") >= 10000000 then
