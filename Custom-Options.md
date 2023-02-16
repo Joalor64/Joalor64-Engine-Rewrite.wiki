@@ -14,10 +14,10 @@ This is an example:
 	"type": "bool",
 	"defaultValue": false,
         "options": "",
-        "minValue": "",
-	"maxValue": "",
-	"changeValue": "",
-        "scrollSpeed": "",
+        "minValue": null,
+	"maxValue": null,
+	"changeValue": null,
+        "scrollSpeed": null,
         "displayFormat": ""
 }
 ```
