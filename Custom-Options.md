@@ -36,5 +36,11 @@ This is an example:
 * `scrollSpeed` - The scroll speed for your option.
 * `displayFormat` - How the data is displayed.
 
-## Quick Note
-If your custom option exists, it will be displayed in "Mod Options". 
+## More Information
+If your custom option exists, it will be displayed in "Mod Options".
+
+And it will be located in "Global".
+
+If you make a mod and then put your custom option there, it will be displayed like this:
+ 
+![](https://user-images.githubusercontent.com/99079926/219513712-632e3e7d-0c8a-4b80-a14e-2e98fae576a4.png?raw=true)
