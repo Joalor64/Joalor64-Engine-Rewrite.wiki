@@ -47,5 +47,5 @@ Here is an example of the `.json`:
 
 Also, links are disabled for the time being.
 
-## Example
-![](https://user-images.githubusercontent.com/45212377/173432708-1fda9a86-74df-4e00-8e8b-605e0ed8f0b0.mp4)
+## In-Game Example
+https://user-images.githubusercontent.com/45212377/173432708-1fda9a86-74df-4e00-8e8b-605e0ed8f0b0.mp4
