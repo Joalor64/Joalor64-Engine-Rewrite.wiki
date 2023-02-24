@@ -13,7 +13,7 @@ This is an example:
 	"saveKey": "modifierCool",
 	"type": "bool",
 	"defaultValue": false,
-        "options": "",
+        "options": null,
         "minValue": null,
 	"maxValue": null,
 	"changeValue": null,
@@ -29,7 +29,7 @@ This is an example:
 * `saveKey` - The option's save tag.
 * `type` - The variable type (e.g. `bool`, `int`).
 * `defaultValue` - The default value of your option (e.g. `true`, `false`).
-* `options` - Not sure what this does, but it's a variable.
+* `options` - This variable is used only if `type` is `string`. It just gives an option a bunch of other options.
 * `minValue` - Minimum value.
 * `maxValue` - Maximum value.
 * `changeValue` - How much the value should change.
