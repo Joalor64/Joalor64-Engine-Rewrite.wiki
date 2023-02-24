@@ -1,6 +1,8 @@
 # Main Menu Customization via JSON
 
-This engine actually allows you to customize the main menu, with the help of JSON, of course. Here's a quick tutorial.
+This engine actually allows you to customize the main menu, with the help of JSON, of course.
+
+Credits go to [BeastlyGhost](https://github.com/BeastlyGhost)/[Gabi](https://github.com/BeastlyGabi).
 
 ## How it Works
 
