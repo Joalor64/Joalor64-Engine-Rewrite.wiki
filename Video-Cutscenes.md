@@ -41,7 +41,7 @@ function onStartCountdown()
 end
 ```
 
-## SWF (Broken at the moment)
+## SWF
 For `.swf`, it's mostly the same thing, but with a flash file.
 
 Example script:
