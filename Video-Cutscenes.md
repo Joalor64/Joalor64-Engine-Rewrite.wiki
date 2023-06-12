@@ -41,6 +41,15 @@ function onStartCountdown()
 end
 ```
 
+Alternatively, you can use either of these lines of code to play `.webm` videos:
+```hx
+FlxG.switchState(new VideoState('video.webm', new YourClass()));
+```
+
+```hx
+FlxG.switchState(new VideoState('video.webm', function() { /*code goes here*/ }));
+```
+
 ## SWF
 For `.swf`, it's mostly the same thing, but with a flash file.
 
