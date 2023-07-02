@@ -8,9 +8,24 @@ Credits go to [BeastlyGhost](https://github.com/BeastlyGhost)/[Gabi](https://git
 
 This allows for custom backgrounds, positions, and even colors.
 
-It also includes new debug keys. `Debug 2` opens the Mods Menu. `RESET` simply reloads the main menu. But only if `enableReloadKey` is set to `true`.
+## JSON Variables
 
-Here is an example of the `.json`:
+* `enableReloadKey` - Allows you to use `R` to reload the main menu.
+* `centerOptions` - Centers the options.
+* `aligntoCenter` - Aligns the options to the center.
+* `optionX` - X position of the options.
+* `optionY` - Y position of the options.
+* `bgX` - X position of the background.
+* `bgY` - Y position of the background.
+* `scaleX` - X scale of the options.
+* `scaleY` - Y scale of the options.
+* `backgroundStatic` - Normal background.
+* `backgroundConfirm` - Background when an option is selected.
+* `colorOnConfirm` - Flicker color when option is selected.
+* `options` - Your options.
+* `links` - Your custom links.
+
+## JSON Example
 
 ```json
 {	
