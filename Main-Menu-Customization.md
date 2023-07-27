@@ -2,7 +2,7 @@
 
 This engine actually allows you to customize the main menu, with the help of JSON, of course.
 
-Credits go to [BeastlyGhost](https://github.com/BeastlyGhost)/[Gabi](https://github.com/BeastlyGabi).
+Credits go to [BeastlyGhost](https://github.com/BeastlyGhost).
 
 ## How it Works
 
