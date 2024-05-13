@@ -1,3 +1,5 @@
+# THIS PAGE IS OUTDATED!! I'LL EDIT IT AT SOME POINT!!
+
 # How to make Custom Options
 
 I don't have a lot of information on this, so I'll try my best to explain.
