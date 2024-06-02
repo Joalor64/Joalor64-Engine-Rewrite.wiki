@@ -1,4 +1,4 @@
-# THIS PAGE IS OUTDATED!! I'LL EDIT IT AT SOME POINT!!
+# THIS PAGE IS OUTDATED!! REFER TO https://github.com/ShadowMario/FNF-PsychEngine/pull/12307
 
 # How to make Custom Options
 
