@@ -2,7 +2,7 @@
 
 This engine actually allows you to customize the main menu, with the help of JSON, of course.
 
-Credits go to [BeastlyGhost](https://github.com/BeastlyGhost).
+Credits go to [crowplexus](https://github.com/crowplexus).
 
 ## How it Works
 
