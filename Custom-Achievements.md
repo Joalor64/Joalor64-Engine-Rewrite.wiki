@@ -1,5 +1,5 @@
 # How to make Custom Achievements
-Credits go to [TheWorldMachinima](https://github.com/TheWorldMachinima), by the way.
+Credits go to [Tahir](https://github.com/TahirKarabekiroglu), by the way.
 
 To make a custom achievement, you'll need a `.json` and `.lua` file.
 
