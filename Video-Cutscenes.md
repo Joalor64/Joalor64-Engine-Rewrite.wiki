@@ -11,7 +11,7 @@ playVideo = true;
 function onStartCountdown()
 	if isStoryMode and not seenCutscene then
 		if playVideo then --Video cutscene plays
-			startVideo('your_video_here'); --Play video file from "videos/" folder
+			startVideo('your_video_here', 'type'); --Play video file from "videos/" folder, type can be 'mp4' or 'webm'
 			playVideo = false;
 			return Function_Stop; --Prevents the song from starting naturally
 		end
@@ -28,7 +28,7 @@ playDialogue = true;
 function onStartCountdown()
 	if isStoryMode and not seenCutscene then
 		if playVideo then --Video cutscene plays first
-			startVideo('your_video_here'); --Play video file from "videos/" folder
+			startVideo('your_video_here', 'type'); --Play video file from "videos/" folder
 			playVideo = false;
 			return Function_Stop; --Prevents the song from starting naturally
 		elseif playDialogue then --Once the video ends it calls onStartCountdown again. Play dialogue this time
@@ -41,13 +41,9 @@ function onStartCountdown()
 end
 ```
 
-Alternatively, you can use either of these lines of code to play `.webm` videos:
+Alternatively, you can use this code to play videos:
 ```hx
-FlxG.switchState(new VideoState('video.webm', new YourClass()));
-```
-
-```hx
-FlxG.switchState(new VideoState('video.webm', function() { /*code goes here*/ }));
+startVideo('video', 'type');
 ```
 
 ## SWF
